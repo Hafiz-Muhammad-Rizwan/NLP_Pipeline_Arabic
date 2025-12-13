@@ -1,0 +1,3 @@
+Flask
+camel-tools
+pyarabic
