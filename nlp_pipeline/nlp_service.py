@@ -130,4 +130,5 @@ if __name__ == "__main__":
     print("Clean Arabic NLP API running at http://127.0.0.1:5005")
     print("POST to /analyze with {'text': '...'}")
     print("=" * 50)
-    app.run(host="127.0.0.1", port=5005, debug=False)
+    port = int(os.environ.get("PORT", 5005))
+    app.run(host="0.0.0.0", port=port)
